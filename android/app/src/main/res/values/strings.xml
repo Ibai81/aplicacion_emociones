@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Emolog</string>
+    <string name="title_activity_main">Emolog</string>
+    <string name="package_name">com.ibai.emolog</string>
+    <string name="custom_url_scheme">com.ibai.emolog</string>
+</resources>
